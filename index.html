@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ApexPlanet 45-day web development internship project covering HTML, CSS, and JavaScript tasks.">
+  <title>ApexPlanet Web Development Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#home">ApexPlanet</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#tools">Tools</a>
+        <a href="#shop">Products</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">45 Days Web Development Internship</p>
+        <h1>Responsive Portfolio and JavaScript Web App</h1>
+        <p>
+          A complete HTML, CSS, and JavaScript project with form validation, local storage,
+          API data, quiz logic, carousel controls, filtering, and sorting.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#tools">Try Features</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Project highlights">
+        <div>
+          <span class="metric">5</span>
+          <span>Internship tasks completed</span>
+        </div>
+        <div>
+          <span class="metric">100%</span>
+          <span>Responsive layout</span>
+        </div>
+        <div>
+          <span class="metric">JS</span>
+          <span>Interactive features</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>Built to demonstrate the full task list</h2>
+      </div>
+      <div class="about-grid">
+        <article>
+          <h3>HTML Structure</h3>
+          <p>Semantic sections, accessible navigation, contact fields, project cards, and content hierarchy.</p>
+        </article>
+        <article>
+          <h3>CSS Styling</h3>
+          <p>Responsive Grid and Flexbox layouts, clean spacing, readable typography, and mobile media queries.</p>
+        </article>
+        <article>
+          <h3>JavaScript</h3>
+          <p>DOM updates, validation, localStorage, API fetching, quiz scoring, carousel controls, and filters.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Project Showcase</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Laptop showing web development code" loading="lazy">
+          <div>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio page with About, Projects, Tools, Products, and Contact sections.</p>
+            <a href="#contact">Discuss Project</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Digital workspace on a laptop" loading="lazy">
+          <div>
+            <h3>Interactive Dashboard</h3>
+            <p>JavaScript widgets for notes, quiz answers, API content, and image carousel behavior.</p>
+            <a href="#tools">Open Tools</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=900&q=80" alt="Online shopping payment terminal" loading="lazy">
+          <div>
+            <h3>Product Listing</h3>
+            <p>Filter and sort products by category, price, and rating using client-side JavaScript.</p>
+            <a href="#shop">Browse Products</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tools" id="tools">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive JavaScript</p>
+        <h2>Task Features</h2>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="card-header">
+            <h3>Saved Notes</h3>
+            <button class="icon-button" id="clearNotes" type="button" aria-label="Clear notes">×</button>
+          </div>
+          <form class="inline-form" id="noteForm">
+            <input id="noteInput" type="text" placeholder="Add a note or task" aria-label="Note text">
+            <button type="submit">Add</button>
+          </form>
+          <ul class="note-list" id="noteList" aria-live="polite"></ul>
+        </article>
+
+        <article class="tool-card">
+          <div class="card-header">
+            <h3>Quick Quiz</h3>
+            <span class="score" id="quizScore">0/3</span>
+          </div>
+          <div class="quiz" id="quiz"></div>
+          <button class="full-button" id="checkQuiz" type="button">Check Answers</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="card-header">
+            <h3>API Joke</h3>
+            <button class="small-button" id="jokeButton" type="button">Refresh</button>
+          </div>
+          <p class="api-text" id="jokeText">Loading a joke from a public API...</p>
+        </article>
+
+        <article class="tool-card carousel-card">
+          <div class="card-header">
+            <h3>Image Carousel</h3>
+            <div class="carousel-controls">
+              <button class="icon-button" id="prevSlide" type="button" aria-label="Previous image">‹</button>
+              <button class="icon-button" id="nextSlide" type="button" aria-label="Next image">›</button>
+            </div>
+          </div>
+          <img id="carouselImage" src="" alt="">
+          <p id="carouselCaption"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">Filtering and Sorting</p>
+        <h2>Product Listing Page</h2>
+      </div>
+      <div class="filters" aria-label="Product filters">
+        <label>
+          Category
+          <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="course">Courses</option>
+            <option value="template">Templates</option>
+            <option value="tool">Tools</option>
+          </select>
+        </label>
+        <label>
+          Sort
+          <select id="sortProducts">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Contact Form</p>
+        <h2>Send a Project Message</h2>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label>
+          Full Name
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <span class="error" id="nameError"></span>
+        </label>
+        <label>
+          Email Address
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <span class="error" id="emailError"></span>
+        </label>
+        <label>
+          Message
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <span class="error" id="messageError"></span>
+        </label>
+        <button class="button primary" type="submit">Submit</button>
+        <p class="success" id="formSuccess" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Completed for ApexPlanet Web Development Internship Tasks 1-5.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
